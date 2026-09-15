@@ -310,7 +310,7 @@ def setup_parser():
     parser.add_argument('-e', '--ecosyspriors', required=True, help='Ecosystem priors CSV-file (mandatory)')
     parser.add_argument('-p', '--plotfmt', default='png', type=parse_plot_format,
                         help="Plot format, either 'png' or 'svg'.")
-    parser.add_argument('-c', '--confthresh', default=CONFIDENCE_THRESHOLD,
+    parser.add_argument('-c', '--confthresh', default=CONFIDENCE_THRESHOLD, type=float,
                         help=f"Confidence threshold for prediction filtering (default {CONFIDENCE_THRESHOLD})")
     parser.add_argument('-v', '--verbosity', default='2', help="Verbosity level, 0 = silent, 1 = info, 2 = debug")
     return parser
