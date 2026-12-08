@@ -1,6 +1,6 @@
 # PAIS-NN
 
-PAIS-NN is a tool for classifying prokaryotic insertion sequences using cluster labels defined by the [Prokaryotic Atlas of Insertion Sequences (PAIS)](https://pais.probst-lab.uni-due.de). It applies a neural network model to predict PAIS cluster labels based on k-mer composition and then estimates the ecosystem proportions of a sample using an expectation-maximization (EM) approach. If you use PAIS-NN in your work, please cite the associated paper: (TODO: add citation).
+PAIS-NN is a tool for classifying prokaryotic insertion sequences using cluster labels defined by the [Prokaryotic Atlas of Insertion Sequences (PAIS)](https://pais.probst-lab.uni-due.de). It applies a neural network model to predict PAIS cluster labels based on k-mer composition and then estimates the ecosystem proportions of a sample using an expectation-maximization (EM) approach. If you use PAIS-NN in your work, please cite the associated paper: Plewka J., Bouderka F., Bornemann T. LV., et al. Prokaryotic insertion sequences of Earth’s biomes. Nat Commun (2026). 10.1038/s41467-026-79867-x
 
 __Features__
 - Sequence embedding using k-mer frequencies
